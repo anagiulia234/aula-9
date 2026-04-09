@@ -1,0 +1,14 @@
+
+function TitulosDuplos(){
+    return (
+        <>
+        <div>
+            <h1>Titulo 1</h1>
+            <h2>Titulo 2</h2>
+
+            </div>
+            </>
+    )
+}
+
+export default TitulosDuplos
